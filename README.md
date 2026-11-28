@@ -1,0 +1,3 @@
+# untitled-event-story-2021
+
+プロジェクトセカイのイベントストーリー（event_story）アセットのうち、2021年のイベント分を配置するリポジトリ。シナリオデータはMonoBehaviourからJSONで取り出しています。
